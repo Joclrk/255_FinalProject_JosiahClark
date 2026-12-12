@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FinalProject255.Checkout"
+             Title="Checkout">
+    <ScrollView>
+        <VerticalStackLayout>
+        <Label
+            Text="Order Summary"
+            FontSize="24"
+            FontAttributes="Bold" />
+        <Label Text="Bread:" />
+        <Label x:Name="BreadValueLabel" />
+        <Label Text="Ingredients:" />
+        <Label x:Name="IngredientsValueLabel" />
+        <Label Text="Side:" />
+        <Label x:Name="SideValueLabel" />
+        <Label Text="Dessert:" />
+        <Label x:Name="DessertValueLabel" />
+        <Label Text="Drink:" />
+        <Label x:Name="DrinkValueLabel" />
+        <Label Text="Price Total:" />
+        <Label x:Name="PriceTotalValueLabel" />
+        <Label Text="Calories Total:" />
+        <Label x:Name="CaloriesTotalValueLabel" />
+        <Button
+            Text="Complete Order"
+            Clicked="CompleteOrder_Clicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

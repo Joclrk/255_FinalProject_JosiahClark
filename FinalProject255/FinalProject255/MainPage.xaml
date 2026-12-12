@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FinalProject255.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            
+            <Picker
+                Title="Select Bread"
+                x:Name ="BreadPicker"
+                ItemDisplayBinding="{Binding BreadName}"
+                SelectedIndexChanged="BreadPicker_SelectedIndexChanged">
+                <Picker.ItemsSource>
+                    <x:Array Type="{x:Type x:String}">
+                        
+                    </x:Array>
+                </Picker.ItemsSource>
+            </Picker>
+            <Image
+                x:Name="BreadImage"
+                HeightRequest="200"
+                WidthRequest="200"
+                Aspect="AspectFit" />
+            <Label
+                x:Name="BreadDescription"
+                FontSize="Medium" />
+            <Label
+                x:Name="BreadPrices"
+                FontSize="Medium" />
+            <Label
+                x:Name="BreadCalories"
+                FontSize="Medium" />
+
+
+            <VerticalStackLayout
+                x:Name="IngredientOptions"
+                BindableLayout.ItemsSource="{Binding IngredientList}">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate>
+                        <HorizontalStackLayout Spacing="20">
+                            <CheckBox CheckedChanged="IngredientCheckBox_CheckedChanged" />
+                            <Image
+                                Source="{Binding IngImage}"
+                                HeightRequest="50"
+                                WidthRequest="50"
+                                Aspect="AspectFit" />
+                            <Label
+                                Text="{Binding IngName}"
+                                VerticalOptions="Center" />
+                            <Label
+                                Text="{Binding IngPrice}"
+                                FontSize="18"
+                                VerticalOptions="Center" />
+                            <Label
+                                Text="Calories:"
+                                FontSize="18"
+                                VerticalOptions="Center" />
+                            <Label 
+                                Text="{Binding IngCalories}"
+                                FontSize="18"
+                                VerticalOptions="Center" />
+                        </HorizontalStackLayout>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+
+            <Button
+                Text="Go to sides"
+                Clicked="ViewSides_Clicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FinalProject255.Sides"
+             Title="Sides">
+    <ScrollView>
+    <VerticalStackLayout>
+        <!-- Picker for selecting sides -->
+        <Picker
+            Title="Select Sides"
+            x:Name ="SidesPicker"
+            ItemDisplayBinding="{Binding SidesName}"
+            SelectedIndexChanged="SidesPicker_SelectedIndexChanged">
+            <Picker.ItemsSource>
+                <x:Array Type="{x:Type x:String}">
+
+                </x:Array>
+            </Picker.ItemsSource>
+        </Picker>
+        <Image
+            x:Name="SidesImage"
+            HeightRequest="200"
+            WidthRequest="200"
+            Aspect="AspectFit" />
+        <Label
+            x:Name="SidesDescription"
+            FontSize="Medium" />
+        <Label
+            x:Name="SidesPrice"
+            FontSize="Medium" />
+        <Label
+            x:Name="SidesCalories"
+            FontSize="Medium" />
+
+        <!--picker for selecting dessert -->
+        <Picker
+            Title="Select Dessert"
+            x:Name ="DessertPicker"
+            ItemDisplayBinding="{Binding DessertName}"
+            SelectedIndexChanged="DessertPicker_SelectedIndexChanged">
+            <Picker.ItemsSource>
+                <x:Array Type="{x:Type x:String}">
+
+                </x:Array>
+            </Picker.ItemsSource>
+        </Picker>
+        <Image
+            x:Name="DessertImage"
+            HeightRequest="200"
+            WidthRequest="200"
+            Aspect="AspectFit" />
+        <Label
+            x:Name="DessertDescription"
+            FontSize="Medium" />
+        <Label
+            x:Name="DessertPrice"
+            FontSize="Medium" />
+        <Label
+            x:Name="DessertCalories"
+            FontSize="Medium" />
+        <!-- Async button to redirect to cart when done-->
+        <Button
+            Text="Go to Drinks"
+            Clicked="ViewDrinks_Clicked" />
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
